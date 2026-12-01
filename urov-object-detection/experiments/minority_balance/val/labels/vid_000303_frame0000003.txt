@@ -1,0 +1,1 @@
+/Users/jyotiraditiyamisra/UROV/urov-object-detection/yolo_dataset/val/labels/vid_000303_frame0000003.txt

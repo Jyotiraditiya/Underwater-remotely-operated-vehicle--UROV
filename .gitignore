@@ -1,0 +1,57 @@
+# macOS
+.DS_Store
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# YOLO datasets
+dataset/
+datasets/
+yolo_dataset/
+
+# Training outputs
+runs/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+
+# Large files
+*.zip
+*.tar.gz
+*.mp4
+
+# MATLAB generated files
+*.asv
+*.slxc
+slprj/
+
+# Compiled files
+build/
+*.o
+*.out
+*.so
+*.dylib
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/

@@ -1,0 +1,253 @@
+{
+  "seed": 42,
+  "target_images_per_class": 150,
+  "max_appearances_per_original_image": 8,
+  "original_train_images": 5773,
+  "balanced_train_image_appearances": 6197,
+  "validation_images": 1439,
+  "train_validation_filename_overlap": 0,
+  "classes": [
+    {
+      "class_id": 0,
+      "class_name": "rov",
+      "original_train_images": 1920,
+      "balanced_train_image_appearances": 2047,
+      "original_train_objects": 2355,
+      "balanced_train_objects": 2580,
+      "validation_images": 801,
+      "validation_objects": 962,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 1,
+      "class_name": "plant",
+      "original_train_images": 219,
+      "balanced_train_image_appearances": 222,
+      "original_train_objects": 237,
+      "balanced_train_objects": 240,
+      "validation_images": 263,
+      "validation_objects": 270,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 2,
+      "class_name": "animal_fish",
+      "original_train_images": 556,
+      "balanced_train_image_appearances": 556,
+      "original_train_objects": 612,
+      "balanced_train_objects": 612,
+      "validation_images": 88,
+      "validation_objects": 152,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 3,
+      "class_name": "animal_starfish",
+      "original_train_images": 95,
+      "balanced_train_image_appearances": 152,
+      "original_train_objects": 311,
+      "balanced_train_objects": 716,
+      "validation_images": 39,
+      "validation_objects": 87,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 4,
+      "class_name": "animal_shells",
+      "original_train_images": 123,
+      "balanced_train_image_appearances": 170,
+      "original_train_objects": 233,
+      "balanced_train_objects": 288,
+      "validation_images": 16,
+      "validation_objects": 16,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 5,
+      "class_name": "animal_crab",
+      "original_train_images": 163,
+      "balanced_train_image_appearances": 163,
+      "original_train_objects": 285,
+      "balanced_train_objects": 285,
+      "validation_images": 23,
+      "validation_objects": 24,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 6,
+      "class_name": "animal_eel",
+      "original_train_images": 252,
+      "balanced_train_image_appearances": 252,
+      "original_train_objects": 335,
+      "balanced_train_objects": 335,
+      "validation_images": 7,
+      "validation_objects": 8,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 7,
+      "class_name": "animal_etc",
+      "original_train_images": 215,
+      "balanced_train_image_appearances": 224,
+      "original_train_objects": 229,
+      "balanced_train_objects": 238,
+      "validation_images": 6,
+      "validation_objects": 6,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 8,
+      "class_name": "trash_clothing",
+      "original_train_images": 49,
+      "balanced_train_image_appearances": 150,
+      "original_train_objects": 49,
+      "balanced_train_objects": 150,
+      "validation_images": 33,
+      "validation_objects": 33,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 9,
+      "class_name": "trash_pipe",
+      "original_train_images": 144,
+      "balanced_train_image_appearances": 150,
+      "original_train_objects": 144,
+      "balanced_train_objects": 150,
+      "validation_images": 12,
+      "validation_objects": 12,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 10,
+      "class_name": "trash_bottle",
+      "original_train_images": 119,
+      "balanced_train_image_appearances": 171,
+      "original_train_objects": 119,
+      "balanced_train_objects": 171,
+      "validation_images": 7,
+      "validation_objects": 7,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 11,
+      "class_name": "trash_bag",
+      "original_train_images": 751,
+      "balanced_train_image_appearances": 758,
+      "original_train_objects": 761,
+      "balanced_train_objects": 768,
+      "validation_images": 147,
+      "validation_objects": 147,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 12,
+      "class_name": "trash_snack_wrapper",
+      "original_train_images": 65,
+      "balanced_train_image_appearances": 150,
+      "original_train_objects": 65,
+      "balanced_train_objects": 150,
+      "validation_images": 19,
+      "validation_objects": 19,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 13,
+      "class_name": "trash_can",
+      "original_train_images": 318,
+      "balanced_train_image_appearances": 318,
+      "original_train_objects": 321,
+      "balanced_train_objects": 321,
+      "validation_images": 138,
+      "validation_objects": 138,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 14,
+      "class_name": "trash_cup",
+      "original_train_images": 23,
+      "balanced_train_image_appearances": 150,
+      "original_train_objects": 23,
+      "balanced_train_objects": 150,
+      "validation_images": 36,
+      "validation_objects": 36,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 15,
+      "class_name": "trash_container",
+      "original_train_images": 404,
+      "balanced_train_image_appearances": 420,
+      "original_train_objects": 431,
+      "balanced_train_objects": 447,
+      "validation_images": 79,
+      "validation_objects": 79,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 16,
+      "class_name": "trash_unknown_instance",
+      "original_train_images": 1974,
+      "balanced_train_image_appearances": 2033,
+      "original_train_objects": 2315,
+      "balanced_train_objects": 2377,
+      "validation_images": 305,
+      "validation_objects": 441,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 17,
+      "class_name": "trash_branch",
+      "original_train_images": 254,
+      "balanced_train_image_appearances": 254,
+      "original_train_objects": 267,
+      "balanced_train_objects": 267,
+      "validation_images": 69,
+      "validation_objects": 69,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 18,
+      "class_name": "trash_wreckage",
+      "original_train_images": 115,
+      "balanced_train_image_appearances": 150,
+      "original_train_objects": 133,
+      "balanced_train_objects": 178,
+      "validation_images": 32,
+      "validation_objects": 32,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 19,
+      "class_name": "trash_tarp",
+      "original_train_images": 107,
+      "balanced_train_image_appearances": 158,
+      "original_train_objects": 115,
+      "balanced_train_objects": 197,
+      "validation_images": 6,
+      "validation_objects": 6,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 20,
+      "class_name": "trash_rope",
+      "original_train_images": 113,
+      "balanced_train_image_appearances": 152,
+      "original_train_objects": 113,
+      "balanced_train_objects": 152,
+      "validation_images": 4,
+      "validation_objects": 4,
+      "remaining_image_deficit": 0
+    },
+    {
+      "class_id": 21,
+      "class_name": "trash_net",
+      "original_train_images": 91,
+      "balanced_train_image_appearances": 150,
+      "original_train_objects": 114,
+      "balanced_train_objects": 186,
+      "validation_images": 13,
+      "validation_objects": 13,
+      "remaining_image_deficit": 0
+    }
+  ]
+}
