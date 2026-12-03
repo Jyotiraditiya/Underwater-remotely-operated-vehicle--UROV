@@ -55,3 +55,14 @@ build/
 # IDE files
 .vscode/
 .idea/
+
+# Generated minority-class balanced datasets
+urov-object-detection/experiments/minority_balance/train/
+urov-object-detection/experiments/minority_balance/val/
+
+# Ultralytics dataset caches
+*.cache
+
+# Generated Python files
+*.egg-info/
+.ipynb_checkpoints/
