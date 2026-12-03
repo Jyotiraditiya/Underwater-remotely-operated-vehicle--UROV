@@ -1,1 +1,0 @@
-/Users/jyotiraditiyamisra/UROV/urov-object-detection/yolo_dataset/train/labels/vid_000147_frame0000001.txt
