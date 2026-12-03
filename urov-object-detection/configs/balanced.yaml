@@ -1,4 +1,3 @@
-path: /Users/jyotiraditiyamisra/UROV/urov-object-detection/experiments/minority_balance
 train: train/images
 val: val/images
 nc: 22
